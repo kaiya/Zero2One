@@ -16,18 +16,8 @@
 
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-    // Override point for customization after application launch.
-    
-    NSUserDefaults *UserDefault = [NSUserDefaults standardUserDefaults];
-    if ([UserDefault stringForKey:@"username"]  == nil ) {
-        
-        UIStoryboard *storyboard = [UIStoryboard storyboardWithName:@"Main" bundle:[NSBundle mainBundle]];
-        id view = [storyboard instantiateViewControllerWithIdentifier:@"LoginView"];
-        self.window.rootViewController = view;
-    }
-    
+    // Window setup lives in SceneDelegate so the app can launch with the scene lifecycle.
     return YES;
-    
 }
 
 
