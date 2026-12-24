@@ -63,6 +63,7 @@
 		D28C20341AFE4B25000932F1 /* AsyncSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = D28C20331AFE4B25000932F1 /* AsyncSocket.m */; };
 		D2B156F41AE8935600EC5473 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = D2B156F31AE8935600EC5473 /* main.m */; };
 		D2B156F71AE8935600EC5473 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D2B156F61AE8935600EC5473 /* AppDelegate.m */; };
+		D2F11C0E2B2D4A7E9B2D0002 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D2F11C0E2B2D4A7E9B2D0003 /* SceneDelegate.m */; };
 		D2B156FD1AE8935600EC5473 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D2B156FB1AE8935600EC5473 /* Main.storyboard */; };
 		D2B156FF1AE8935600EC5473 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D2B156FE1AE8935600EC5473 /* Images.xcassets */; };
 		D2B157021AE8935600EC5473 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = D2B157001AE8935600EC5473 /* LaunchScreen.xib */; };
@@ -163,6 +164,8 @@
 		D2B156F31AE8935600EC5473 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		D2B156F51AE8935600EC5473 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		D2B156F61AE8935600EC5473 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		D2F11C0E2B2D4A7E9B2D0003 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		D2F11C0E2B2D4A7E9B2D0004 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
 		D2B156FC1AE8935600EC5473 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		D2B156FE1AE8935600EC5473 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		D2B157011AE8935600EC5473 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
@@ -367,6 +370,8 @@
 				D221A7301B08DE6200243EEF /* images */,
 				D2B156F51AE8935600EC5473 /* AppDelegate.h */,
 				D2B156F61AE8935600EC5473 /* AppDelegate.m */,
+				D2F11C0E2B2D4A7E9B2D0004 /* SceneDelegate.h */,
+				D2F11C0E2B2D4A7E9B2D0003 /* SceneDelegate.m */,
 				D2DAB2471B03DAC600E0431D /* RecordTableViewController.h */,
 				D2DAB2481B03DAC600E0431D /* RecordTableViewController.m */,
 				D24045481AE9297E009A74C5 /* RecordRecognViewController.h */,
@@ -446,6 +451,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = D2B157111AE8935600EC5473 /* Build configuration list for PBXNativeTarget "Zero2One" */;
 			buildPhases = (
+				D2F11C0E2B2D4A7E9B2D0001 /* Realign iflyMSC */,
 				D2B156EA1AE8935600EC5473 /* Sources */,
 				D2B156EB1AE8935600EC5473 /* Frameworks */,
 				D2B156EC1AE8935600EC5473 /* Resources */,
@@ -561,6 +567,32 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		D2F11C0E2B2D4A7E9B2D0001 /* Realign iflyMSC */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 0;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(PROJECT_DIR)/lib/iflyMSC.framework/iflyMSC",
+				"$(PROJECT_DIR)/scripts/realign-iflymsc.sh",
+			);
+			name = "Realign iflyMSC";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/realigned-lib/iflyMSC.framework/iflyMSC",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "\"${PROJECT_DIR}/scripts/realign-iflymsc.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		D2B156EA1AE8935600EC5473 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -584,6 +616,7 @@
 				D22FFD471AE9E26000172DD3 /* AboutMeTableViewController.m in Sources */,
 				D28C20341AFE4B25000932F1 /* AsyncSocket.m in Sources */,
 				D2B156F71AE8935600EC5473 /* AppDelegate.m in Sources */,
+				D2F11C0E2B2D4A7E9B2D0002 /* SceneDelegate.m in Sources */,
 				D2B156F41AE8935600EC5473 /* main.m in Sources */,
 				D227A1D91AF725A1001987C2 /* AboutViewController.m in Sources */,
 				D240454A1AE9297E009A74C5 /* RecordRecognViewController.m in Sources */,
@@ -667,7 +700,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -703,7 +736,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				VALIDATE_PRODUCT = YES;
@@ -718,12 +751,15 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer: Wei Feng Hou (P4XREMZX86)";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				DEVELOPMENT_TEAM = EP23P29QM3;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
+					"$(DERIVED_FILE_DIR)/realigned-lib",
 					"$(PROJECT_DIR)/lib",
 				);
 				INFOPLIST_FILE = Zero2One/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kyawn.Zero2One;
 				PRODUCT_NAME = Zero2One;
 				SWIFT_OBJC_BRIDGING_HEADER = "Zero2One/Zero2One-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -738,12 +774,15 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer: Wei Feng Hou (P4XREMZX86)";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				DEVELOPMENT_TEAM = EP23P29QM3;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
+					"$(DERIVED_FILE_DIR)/realigned-lib",
 					"$(PROJECT_DIR)/lib",
 				);
 				INFOPLIST_FILE = Zero2One/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kyawn.Zero2One;
 				PRODUCT_NAME = Zero2One;
 				SWIFT_OBJC_BRIDGING_HEADER = "Zero2One/Zero2One-Bridging-Header.h";
 			};

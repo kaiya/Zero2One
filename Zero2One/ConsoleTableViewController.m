@@ -184,21 +184,21 @@
     
     NSLog(@"Low pass results: %f",lowPassResults);
     
-    if (0 < lowPassResults <= 0.06) {
+    if (lowPassResults > 0 && lowPassResults <= 0.06) {
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:0]] status:nil];
-    }else if (0.06 < lowPassResults <= 0.13){
+    }else if (lowPassResults > 0.06 && lowPassResults <= 0.13){
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:1]] status:nil];
-    }else if (0.13 < lowPassResults <= 0.29){
+    }else if (lowPassResults > 0.13 && lowPassResults <= 0.29){
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:2]] status:nil];
-    }else if (0.29 < lowPassResults <= 0.41){
+    }else if (lowPassResults > 0.29 && lowPassResults <= 0.41){
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:3]] status:nil];
-    }else if (0.41 < lowPassResults <= 0.53){
+    }else if (lowPassResults > 0.41 && lowPassResults <= 0.53){
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:4]] status:nil];
-    }else if (0.53 < lowPassResults <= 0.67){
+    }else if (lowPassResults > 0.53 && lowPassResults <= 0.67){
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:5]] status:nil];
-    }else if (0.67 < lowPassResults <= 0.76){
+    }else if (lowPassResults > 0.67 && lowPassResults <= 0.76){
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:6]] status:nil];
-    }else if (0.83 < lowPassResults <= 0.9){
+    }else if (lowPassResults > 0.83 && lowPassResults <= 0.9){
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:7]] status:nil];
     }else{
         [SVProgressHUD showImage:[UIImage imageNamed:[volumImages objectAtIndex:7]] status:nil];
